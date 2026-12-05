@@ -1,3 +1,5 @@
+[https://predictive-maintenance-agent-209.streamlit.app](https://predictive-maintenance-agent-209.streamlit.app)
+
 # 🏭 Industrial Predictive Maintenance Control Center
 
 An end-to-end **Hybrid Predictive Maintenance System** combining **Unsupervised Anomaly Detection (Isolation Forest)** with an **Autonomous Agentic AI** for 10–60 minute early failure warnings, physics-based root-cause diagnosis, and automated maintenance ticket logging.
