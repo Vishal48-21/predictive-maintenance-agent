@@ -198,7 +198,8 @@ if run_clicked:
         ax2_t.plot(timestamps, tool_wears, color="#bb86fc", linestyle="-.", label="Tool Wear [min]")
         ax2.set_ylabel("Torque [Nm]", color="#ffaa00")
         ax2_t.set_ylabel("Tool Wear [min]", color="#bb86fc")
-        plt.xticks(rotation=45)
+        ax2.set_xticks(range(0, len(timestamps), 4))
+        ax2.set_xticklabels([timestamps[i] for i in range(0, len(timestamps), 4)], rotation=30, ha="right")
         plt.tight_layout()
         st.pyplot(fig)
 
