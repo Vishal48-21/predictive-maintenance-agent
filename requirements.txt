@@ -4,6 +4,3 @@ numpy
 scikit-learn
 matplotlib
 google-genai
-import sklearn, numpy
-print("scikit-learn==" + sklearn.__version__)
-print("numpy==" + numpy.__version__)
